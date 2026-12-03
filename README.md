@@ -2,13 +2,10 @@ Underwater float housing design
 Specify design requirements
 In Data, set the design depth, safety factor, target net buoyancy, and material properties. Review the recommended float radius and wall thickness, then select Create Housing.
 
-<p align="center">
-  <img src="" width="90%" />
-</p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/65087ff7-da21-4cb9-b3a0-e2a3104f2fe5" width="27%" />
-  <img src="https://github.com/user-attachments/assets/8086ed0e-bc76-4ba9-96d3-5811795c22ba" width="48%" />
+  <img src="https://github.com/evan-lahr/FLOAT_SPEC/blob/main/design_float.png" width="27%" />
+  <img src="https://github.com/evan-lahr/FLOAT_SPEC/blob/main/design_spec_.png" width="48%" />
 </p>
 
 Produce and modify float design

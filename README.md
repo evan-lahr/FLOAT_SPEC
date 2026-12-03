@@ -3,7 +3,7 @@ Specify design requirements
 In Data, set the design depth, safety factor, target net buoyancy, and material properties. Review the recommended float radius and wall thickness, then select Create Housing.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/65087ff7-da21-4cb9-b3a0-e2a3104f2fe5" width="27%" />
+  <img src="[https://github.com/user-attachments/assets/65087ff7-da21-4cb9-b3a0-e2a3104f2fe5](https://raw.githubusercontent.com/evan-lahr/FLOAT_SPEC/refs/heads/main/design_workholding.png)" width="90%" />
 </p>
 
 Produce and modify float design

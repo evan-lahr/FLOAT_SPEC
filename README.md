@@ -1,4 +1,6 @@
 # Underwater float housing design
+# [Download the .exe version here](https://drive.google.com/file/d/1gcZjyvcFqMWqfYxbveyzKda2LKpNoM5K/view?usp=sharing)
+
 
 ### Specify design requirements
 ##### In Data, set the design depth, safety factor, target net buoyancy, and material properties. Review the recommended float radius and wall thickness, then select Create Housing.

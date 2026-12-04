@@ -1,5 +1,5 @@
 # Underwater float housing design
-### [Complete .exe version available here](https://drive.google.com/file/d/1gcZjyvcFqMWqfYxbveyzKda2LKpNoM5K/view?usp=sharing)
+### [Complete .exe download here](https://drive.google.com/file/d/1gcZjyvcFqMWqfYxbveyzKda2LKpNoM5K/view?usp=sharing)
 
 
 ### Step 1. Specify design requirements
